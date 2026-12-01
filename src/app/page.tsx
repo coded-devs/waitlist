@@ -7,6 +7,7 @@ import { WhyTwizrr } from "@/components/sections/why-twizrr";
 import { ForPeople } from "@/components/sections/for-people";
 import { ForCreators } from "@/components/sections/for-creators";
 import { ForBusinesses } from "@/components/sections/for-businesses";
+import { FeedDiscovery } from "@/components/sections/feed-discovery";
 import { ClosingCTA } from "@/components/sections/closing-cta";
 import { Waitlist } from "@/components/sections/waitlist";
 import { FAQ } from "@/components/sections/faq";
@@ -31,6 +32,7 @@ export default function Home() {
         <ForPeople />
         <ForCreators />
         <ForBusinesses />
+        <FeedDiscovery />
         <ClosingCTA />
         <Waitlist />
         <FAQ />

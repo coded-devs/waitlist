@@ -45,7 +45,6 @@ export function ClosingCTA() {
 
             <WaitlistButton className="mt-2" />
 
-            <p className="text-sm">Everyone is welcome to join the waitlist.</p>
           </div>
         </Reveal>
       </Container>

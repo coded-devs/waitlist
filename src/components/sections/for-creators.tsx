@@ -33,9 +33,6 @@ export function ForCreators() {
               ))}
             </div>
 
-            <p className="border-saffron text-bianca/75 mt-8 border-l-2 pl-4 text-sm leading-relaxed">
-              Creators will be among the first groups considered for early beta access.
-            </p>
           </Reveal>
 
           <Reveal className="lg:order-1" direction="right" distance={20}>

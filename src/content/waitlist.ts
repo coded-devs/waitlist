@@ -19,9 +19,7 @@ export const heroContent = {
   highlightedText: "Twizrr.",
 
   description:
-    "A new social experience for connecting, sharing and discovering content. Join the waitlist and help shape what comes next.",
-
-  accessNote: "Open to everyone. Beta access by invitation.",
+    "A new social platform bringing people, creators and businesses together to connect, share, discover and grow.",
 
   scrollLabel: "Discover more",
 } as const;
@@ -32,26 +30,26 @@ export const introductionContent = {
   title: "A new way to connect, share and discover.",
 
   description:
-    "Twizrr is a social platform for people, creators and businesses to express themselves, discover interesting content and build meaningful connections.",
+    "Twizrr is a social platform for people, creators and businesses to connect, share content, discover interesting things and access new opportunities.",
 } as const;
 
 export const audienceContent = {
   people: {
     title: "Find your people.",
     description:
-      "It's a place to connect with others, share content, discover interesting things and build meaningful connections.",
+      "Connect with others, share content, discover interesting posts and products, and join conversations. We're also building a way to shop safely without leaving Twizrr.",
   },
 
   creators: {
-    title: "Give your creativity a space.",
+    title: "Create, grow and earn.",
     description:
-      "Twizrr provides tools and features that help creators create and share content, build an audience, grow their presence and earn from what they create.",
+      "Share your content, grow your audience and build your personal brand. We're also building ways for creators to earn through brand partnerships and commissions from sales they help generate.",
   },
 
   businesses: {
-    title: "Be part of the conversation.",
+    title: "Reach more people. Grow your business.",
     description:
-      "Twizrr provides business tools such as inventory orders and product management, store profiles and an easier way to manage their operations, connect with customers and turn the attention their products gain into more sales.",
+      "Showcase your products, connect with customers and work with creators to reach more people. Twizrr is also building tools to sell directly through the platform and manage your business.",
   },
 } as const;
 
@@ -59,42 +57,51 @@ export const closingContent = {
   title: "Be part of what comes next.",
 
   description:
-    "Join the Twizrr waitlist for a chance to experience the beta and help shape the future of the platform.",
+    "Join the Twizrr waitlist and be among the first to experience what we're building.",
 } as const;
 
 export const faqs = [
   {
     question: "What is Twizrr?",
     answer:
-      "Twizrr is a social platform being built for people, creators and businesses to connect, share and discover content.",
+      "Twizrr is a social platform for people, creators and businesses to connect, share content, discover interesting things and access new opportunities.",
   },
   {
     question: "Who can join the waitlist?",
     answer: "Everyone interested in Twizrr can join the waitlist.",
   },
   {
-    question: "Does joining guarantee beta access?",
+    question: "What can I do on Twizrr?",
     answer:
-      "No. Beta access is invitation-based. Selected participants will receive further instructions by email.",
+      "You can share content, discover interesting posts, connect with people and join conversations. We're also building a better feed with integrated shopping, so you can discover products and buy securely without leaving the platform.",
   },
   {
-    question: "What can I expect from the initial beta?",
+    question: "How can creators earn on Twizrr?",
     answer:
-      "The initial beta focuses on the social experience, including content creation, discovery and social interactions.",
+      "We're building ways for creators to earn through brand partnerships, paid content and commissions from sales they help generate. You won't need a huge following to explore these opportunities.",
   },
   {
-    question: "Can I join using my phone?",
+    question: "What can businesses do on Twizrr?",
     answer:
-      "Yes. The waitlist website is accessible on mobile devices, although the initial product beta is desktop-first.",
+      "Businesses will be able to showcase products, connect with customers, partner with creators, sell products and manage their operations.",
+  },
+  {
+    question: "What can I expect from the beta?",
+    answer:
+      "The beta will start with the social experience, including sharing content, discovering posts and connecting with others. More features will be introduced as Twizrr grows.",
+  },
+  {
+    question: "When will I get access to Twizrr?",
+    answer: "We'll notify you by email when the beta is ready.",
   },
 ] as const;
 export const discoveryContent = {
   eyebrow: "Feed & Discovery",
 
-  title: "Discover something worth your attention.",
+  title: "A better feed for discovery.",
 
   description:
-    "Explore new interests, discover creators and find conversations that matter to you.",
+    "We're building a social feed that helps you discover relevant content, connect with people and find conversations that interest you. It also helps creators and businesses reach the right audience.\n\nWith commerce integrated into the experience, you'll also be able to discover products and shop securely without leaving Twizrr.",
 
   highlights: [
     {

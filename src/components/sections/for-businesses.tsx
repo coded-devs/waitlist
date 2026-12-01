@@ -32,10 +32,6 @@ export function ForBusinesses() {
               ))}
             </div>
 
-            <p className="border-saffron text-mocha mt-8 border-l-2 pl-4 text-sm leading-relaxed">
-              The initial beta focuses on social experiences. Dedicated business and commerce
-              features will come later.
-            </p>
           </Reveal>
 
           <Reveal direction="left" distance={20}>
