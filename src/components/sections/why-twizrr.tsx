@@ -1,5 +1,6 @@
 import { Compass, Handshake, ShoppingBag } from "lucide-react";
 
+import styles from "./why-twizrr.module.css";
 import { Container } from "@/components/ui/container";
 import { Reveal } from "@/components/motion/reveal";
 import { Stagger, StaggerItem } from "@/components/motion/stagger";
@@ -30,7 +31,7 @@ export function WhyTwizrr() {
     <section
       id="why-twizrr"
       aria-labelledby="why-heading"
-      className="bg-saffron text-espresso relative isolate scroll-mt-24 overflow-hidden py-20 sm:py-28"
+      className="bg-saffron text-espresso relative isolate scroll-mt-24 overflow-visible py-20 sm:py-28 md:overflow-hidden"
     >
       <Container>
         <Reveal>
@@ -53,9 +54,12 @@ export function WhyTwizrr() {
           </div>
         </Reveal>
 
-        <Stagger className="mt-14 grid gap-8 md:grid-cols-3">
+        <Stagger className={`mt-14 grid gap-8 md:grid-cols-3 ${styles.benefits}`}>
           {principles.map((principle) => (
-            <StaggerItem key={principle.title} className="border-espresso/30 border-t pt-6">
+            <StaggerItem
+              key={principle.title}
+              className={`border-espresso/30 border-t pt-6 ${styles.benefit}`}
+            >
               <principle.icon className="size-6" aria-hidden="true" />
 
               <h3 className="font-display mt-4 text-2xl font-bold text-balance">
