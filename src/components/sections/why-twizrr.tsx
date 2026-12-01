@@ -1,23 +1,27 @@
+import { Compass, Handshake, ShoppingBag } from "lucide-react";
+
 import { Container } from "@/components/ui/container";
 import { Reveal } from "@/components/motion/reveal";
 import { Stagger, StaggerItem } from "@/components/motion/stagger";
 
 const principles = [
   {
-    number: "01",
-    title: "Better discovery",
-    description: "Find relevant content, interesting creators and conversations worth your attention.",
-  },
-  {
-    number: "02",
-    title: "More ways to earn",
+    title: "A feed you own.",
     description:
-      "Grow your presence and explore opportunities to earn through collaborations with brands and businesses.",
+      "Discover content and conversations that interest you, while creators and businesses reach people who care about what they share.",
+    icon: Compass,
   },
   {
-    number: "03",
-    title: "Discover and shop",
-    description: "Explore products, connect with businesses and shop securely without leaving Twizrr.",
+    title: "Turn creativity into opportunities.",
+    description:
+      "Grow your audience, work with brands and businesses, and find ways to earn from your creativity, even without a massive following.",
+    icon: Handshake,
+  },
+  {
+    title: "Discover it. Shop it.",
+    description:
+      "Find products while scrolling and shop safely without leaving Twizrr. For Businesses; showcase your products, reach more customers, get orders and manage everything in one place.",
+    icon: ShoppingBag,
   },
 ];
 
@@ -51,10 +55,12 @@ export function WhyTwizrr() {
 
         <Stagger className="mt-14 grid gap-8 md:grid-cols-3">
           {principles.map((principle) => (
-            <StaggerItem key={principle.number} className="border-espresso/30 border-t pt-6">
-              <span className="text-sm font-medium">{principle.number} /</span>
+            <StaggerItem key={principle.title} className="border-espresso/30 border-t pt-6">
+              <principle.icon className="size-6" aria-hidden="true" />
 
-              <h3 className="font-display mt-4 text-2xl font-bold">{principle.title}</h3>
+              <h3 className="font-display mt-4 text-2xl font-bold text-balance">
+                {principle.title}
+              </h3>
 
               <p className="text-espresso/85 mt-3 leading-relaxed">{principle.description}</p>
             </StaggerItem>
