@@ -23,7 +23,6 @@ export const heroContent = {
 
   accessNote: "Open to everyone.",
 
-  scrollLabel: "Discover more",
 } as const;
 
 export const introductionContent = {
