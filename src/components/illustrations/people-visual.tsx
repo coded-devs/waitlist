@@ -5,9 +5,10 @@ export function PeopleVisual() {
     <BrandIllustration
       src="/illustrations/people.webp"
       alt="Smartphones, conversation bubbles and hearts illustrating social connections."
-      width={1200}
-      height={788}
-      className="max-w-xl rounded-3xl"
+      width={1800}
+      height={1200}
+      className="bg-berry aspect-[3/2] max-w-xl rounded-3xl"
+      imageClassName="h-full object-contain"
     />
   );
 }

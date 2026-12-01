@@ -36,10 +36,6 @@ export function Community() {
               <ArrowUpRight className="size-4" aria-hidden="true" />
             </a>
 
-            <p className="text-bianca/75 mt-5 max-w-md text-sm leading-relaxed">
-              Joining the WhatsApp community is optional and separate from beta waitlist
-              registration.
-            </p>
           </Reveal>
 
           <Reveal direction="left">
