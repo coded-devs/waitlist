@@ -1,22 +1,27 @@
+import { Compass, Handshake, ShoppingBag } from "lucide-react";
+
 import { Container } from "@/components/ui/container";
 import { Reveal } from "@/components/motion/reveal";
 import { Stagger, StaggerItem } from "@/components/motion/stagger";
 
 const principles = [
   {
-    number: "01",
-    title: "Connection",
-    description: "Bring people closer through shared interests and meaningful conversations.",
+    title: "A feed you own.",
+    description:
+      "Discover content and conversations that interest you, while creators and businesses reach people who care about what they share.",
+    icon: Compass,
   },
   {
-    number: "02",
-    title: "Creativity",
-    description: "Create space for expression, ideas and original content.",
+    title: "Turn creativity into opportunities.",
+    description:
+      "Grow your audience, work with brands and businesses, and find ways to earn from your creativity, even without a massive following.",
+    icon: Handshake,
   },
   {
-    number: "03",
-    title: "Discovery",
-    description: "Make room for new perspectives, interests and communities.",
+    title: "Discover it. Shop it.",
+    description:
+      "Find products while scrolling and shop safely without leaving Twizrr. For Businesses; showcase your products, reach more customers, get orders and manage everything in one place.",
+    icon: ShoppingBag,
   },
 ];
 
@@ -42,18 +47,20 @@ export function WhyTwizrr() {
             </div>
 
             <p className="max-w-xl text-lg leading-relaxed sm:text-xl">
-              We&apos;re building Twizrr to bring people, creators and businesses closer together,
-              where content leads to connections, discovery, opportunities and growth.
+              On Twizrr, you can discover content that interests you, grow your audience, connect
+              with customers and find new opportunities through the things you share.
             </p>
           </div>
         </Reveal>
 
         <Stagger className="mt-14 grid gap-8 md:grid-cols-3">
           {principles.map((principle) => (
-            <StaggerItem key={principle.number} className="border-espresso/30 border-t pt-6">
-              <span className="text-sm font-medium">{principle.number} /</span>
+            <StaggerItem key={principle.title} className="border-espresso/30 border-t pt-6">
+              <principle.icon className="size-6" aria-hidden="true" />
 
-              <h3 className="font-display mt-4 text-2xl font-bold">{principle.title}</h3>
+              <h3 className="font-display mt-4 text-2xl font-bold text-balance">
+                {principle.title}
+              </h3>
 
               <p className="text-espresso/85 mt-3 leading-relaxed">{principle.description}</p>
             </StaggerItem>

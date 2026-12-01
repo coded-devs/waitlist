@@ -22,7 +22,7 @@ export function ForBusinesses() {
             />
 
             <div className="mt-8 flex flex-wrap gap-3">
-              {["Brand storytelling", "Social engagement", "Community"].map((item) => (
+              {["Product discovery", "Creator partnerships", "Direct sales"].map((item) => (
                 <span
                   key={item}
                   className="border-mocha/20 text-espresso rounded-full border px-4 py-2 text-sm"

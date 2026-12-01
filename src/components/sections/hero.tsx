@@ -47,10 +47,9 @@ export function Hero() {
         <div className="flex justify-center">
           <a
             href="#about"
+            aria-label="Scroll to learn more about Twizrr"
             className="text-bianca/70 hover:text-saffron inline-flex flex-col items-center gap-2 rounded-md px-4 py-3 text-sm transition-colors motion-reduce:transition-none"
           >
-            {heroContent.scrollLabel}
-
             <ArrowDown className="text-saffron size-5" aria-hidden="true" />
           </a>
         </div>

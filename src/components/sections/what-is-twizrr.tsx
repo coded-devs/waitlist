@@ -8,15 +8,19 @@ import { introductionContent } from "@/content/waitlist";
 const concepts = [
   {
     title: "Connect.",
-    description: "Meet people and build connections around shared interests.",
-  },
-  {
-    title: "Share.",
-    description: "Express yourself and share what matters to you.",
+    description: "Share what matters to you, meet people with similar interests and join conversations.",
   },
   {
     title: "Discover.",
-    description: "Explore new perspectives, creators and conversations.",
+    description: "Explore relevant content, interesting creators, products and new ideas.",
+  },
+  {
+    title: "Earn.",
+    description: "Turn your creativity into income through opportunities to work with brands and businesses.",
+  },
+  {
+    title: "Grow.",
+    description: "Showcase your products, reach more customers and turn attention into sales.",
   },
 ];
 
@@ -42,7 +46,7 @@ export function WhatIsTwizrr() {
           <IntroductionVisual />
         </Reveal>
 
-        <Stagger className="mx-auto mt-12 grid max-w-5xl gap-8 md:grid-cols-3">
+        <Stagger className="mx-auto mt-12 grid max-w-5xl gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {concepts.map((concept) => (
             <StaggerItem key={concept.title} className="border-mocha/20 border-t pt-6">
               <h3 className="font-display text-espresso text-3xl font-bold">{concept.title}</h3>

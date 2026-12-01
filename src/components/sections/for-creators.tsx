@@ -23,7 +23,7 @@ export function ForCreators() {
             />
 
             <div className="mt-8 flex flex-wrap gap-3">
-              {["Creative expression", "Content", "Community"].map((item) => (
+              {["Audience growth", "Brand partnerships", "Build your brand"].map((item) => (
                 <span
                   key={item}
                   className="border-saffron/30 text-saffron rounded-full border px-4 py-2 text-sm"

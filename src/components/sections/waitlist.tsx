@@ -13,7 +13,7 @@ export function Waitlist() {
       <Container>
         <SectionHeading
           id="waitlist-heading"
-          eyebrow="Join the community"
+          eyebrow="Beta updates"
           title="Join the Twizrr waitlist."
           description="Tell us a little about yourself and what you would like to experience on Twizrr."
           align="center"
