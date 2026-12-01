@@ -5,7 +5,7 @@ export const siteConfig = {
   title: "Twizrr — Join the Waitlist",
 
   description:
-    "A new social experience bringing people, creators and businesses together to connect, share, discover and grow.",
+    "Join The Conversation",
 
   waitlist: {
     formId: "5XxZMd",

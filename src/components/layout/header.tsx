@@ -2,6 +2,7 @@
 
 import { useEffect, useId, useRef, useState } from "react";
 import { Menu, X } from "lucide-react";
+import { motion, useReducedMotion, type Variants } from "motion/react";
 
 import { Container } from "@/components/ui/container";
 import { BrandLogo } from "@/components/ui/brand-logo";
@@ -10,10 +11,49 @@ import { navigation } from "@/content/waitlist";
 
 const headerButtonStyles = "bg-espresso text-bianca hover:bg-espresso/85";
 
+const mobileMenuVariants: Variants = {
+  closed: {
+    height: 0,
+    opacity: 0,
+    transition: {
+      height: { duration: 0.3, ease: [0.4, 0, 0.2, 1] },
+      opacity: { duration: 0.16 },
+      when: "afterChildren",
+    },
+  },
+  open: {
+    height: "auto",
+    opacity: 1,
+    transition: {
+      height: { duration: 0.42, ease: [0.22, 1, 0.36, 1] },
+      opacity: { duration: 0.2, delay: 0.04 },
+      when: "beforeChildren",
+    },
+  },
+};
+
+const mobileMenuItemVariants: Variants = {
+  closed: { opacity: 0, y: -8 },
+  open: { opacity: 1, y: 0, transition: { duration: 0.22 } },
+};
+
 export function Header() {
   const [isOpen, setIsOpen] = useState(false);
+  const shouldReduceMotion = useReducedMotion();
   const menuId = useId();
   const menuButtonRef = useRef<HTMLButtonElement>(null);
+  const menuVariants = shouldReduceMotion
+    ? {
+        closed: { height: 0, opacity: 0, transition: { duration: 0 } },
+        open: { height: "auto", opacity: 1, transition: { duration: 0 } },
+      }
+    : mobileMenuVariants;
+  const menuItemVariants = shouldReduceMotion
+    ? {
+        closed: { opacity: 0, transition: { duration: 0 } },
+        open: { opacity: 1, transition: { duration: 0 } },
+      }
+    : mobileMenuItemVariants;
 
   useEffect(() => {
     if (!isOpen) return;
@@ -61,7 +101,7 @@ export function Header() {
             aria-expanded={isOpen}
             aria-controls={menuId}
             onClick={() => setIsOpen((current) => !current)}
-            className="border-espresso/20 text-espresso hover:bg-espresso/10 flex size-11 items-center justify-center rounded-full border transition-colors motion-reduce:transition-none md:hidden"
+            className="text-espresso hover:text-espresso/70 flex size-11 items-center justify-center transition-colors motion-reduce:transition-none md:hidden"
           >
             {isOpen ? (
               <X className="size-6" aria-hidden="true" />
@@ -72,29 +112,54 @@ export function Header() {
         </div>
 
         {/* Mobile navigation */}
-        <nav
+        <motion.nav
           id={menuId}
-          hidden={!isOpen}
           aria-label="Mobile navigation"
-          className="border-espresso/15 border-t pt-4 pb-6 md:hidden"
+          aria-hidden={!isOpen}
+          inert={!isOpen}
+          initial={false}
+          animate={isOpen ? "open" : "closed"}
+          variants={menuVariants}
+          className="overflow-hidden md:hidden"
         >
-          <div className="flex flex-col gap-2">
+          <motion.div
+            variants={{
+              open: {
+                transition: {
+                  staggerChildren: shouldReduceMotion ? 0 : 0.065,
+                  delayChildren: shouldReduceMotion ? 0 : 0.04,
+                },
+              },
+              closed: {
+                transition: {
+                  staggerChildren: shouldReduceMotion ? 0 : 0.035,
+                  staggerDirection: -1,
+                },
+              },
+            }}
+            className="border-espresso/15 flex flex-col gap-2 border-t pt-4 pb-6"
+          >
             {navigation.map((item) => (
-              <a
+              <motion.a
                 key={item.href}
                 href={item.href}
                 onClick={() => setIsOpen(false)}
+                variants={menuItemVariants}
                 className="text-espresso hover:bg-espresso/10 rounded-lg px-3 py-3 font-medium transition-colors motion-reduce:transition-none"
               >
                 {item.label}
-              </a>
+              </motion.a>
             ))}
 
-            <div className="mt-4" onClick={() => setIsOpen(false)}>
+            <motion.div
+              variants={menuItemVariants}
+              className="mt-4"
+              onClick={() => setIsOpen(false)}
+            >
               <WaitlistButton className={`w-full justify-center ${headerButtonStyles}`} />
-            </div>
-          </div>
-        </nav>
+            </motion.div>
+          </motion.div>
+        </motion.nav>
       </Container>
     </header>
   );
