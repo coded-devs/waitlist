@@ -102,6 +102,8 @@ export function Footer() {
 
           <a
             href="https://codeddevs.org"
+            target="_blank"
+            rel="noopener noreferrer"
             className="text-bianca/60 hover:text-bianca inline-flex w-fit items-center gap-2 transition-colors motion-reduce:transition-none"
           >
             <span>A product of</span>
