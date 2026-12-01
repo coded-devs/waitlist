@@ -16,7 +16,7 @@ export function ForPeople() {
           <Reveal>
             <SectionHeading
               id="people-heading"
-              eyebrow="For people"
+              eyebrow="For you"
               title={audienceContent.people.title}
               description={audienceContent.people.description}
             />

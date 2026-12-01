@@ -9,7 +9,8 @@ export function HeroVisual() {
       height={960}
       priority
       sizes="(max-width: 640px) 90vw, 480px"
-      className="max-w-120 rounded-4xl"
+      className="bg-berry aspect-[5/4] max-w-120 rounded-4xl"
+      imageClassName="h-full object-contain"
     />
   );
 }

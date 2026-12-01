@@ -1,6 +1,7 @@
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Reveal } from "@/components/motion/reveal";
+import { BrandIllustration } from "@/components/ui/brand-illustration";
 import { discoveryContent } from "@/content/waitlist";
 
 export function FeedDiscovery() {
@@ -23,11 +24,14 @@ export function FeedDiscovery() {
         </Reveal>
 
         <Reveal className="mt-10 sm:mt-14">
-          <div
-            role="img"
-            aria-label="Banner image placeholder for banner2.webp"
-            data-image-src="/illustrations/banner2.webp"
-            className="bg-berry mx-auto aspect-[3/1] w-full max-w-4xl rounded-2xl"
+          <BrandIllustration
+            src="/illustrations/banner2.webp?v=20261201"
+            alt="Twizrr feed and discovery banner."
+            width={2400}
+            height={800}
+            unoptimized
+            className="bg-berry aspect-[3/1] max-w-4xl rounded-2xl"
+            imageClassName="h-full object-cover"
           />
         </Reveal>
       </Container>

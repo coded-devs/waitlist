@@ -24,6 +24,6 @@ export const socialConfig = {
 
     href: "https://chat.whatsapp.com/HjIFgXLxcqi8GgE4nG6aH3?s=cl&p=i&mlu=4&ilr=4&iam=2",
 
-    qrCode: "/images/whatsapp-qr.png",
+    qrCode: "/illustrations/whatsapp-qr.png",
   },
 } as const;

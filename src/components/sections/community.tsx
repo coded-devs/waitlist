@@ -1,10 +1,9 @@
-import Image from "next/image";
-
 import { ArrowUpRight, MessageCircle } from "lucide-react";
 
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Reveal } from "@/components/motion/reveal";
+import { BrandIllustration } from "@/components/ui/brand-illustration";
 import { socialConfig } from "@/config/socials";
 
 export function Community() {
@@ -32,22 +31,23 @@ export function Community() {
               className="bg-saffron text-espresso hover:bg-saffron/85 mt-8 inline-flex min-h-12 items-center justify-center gap-3 rounded-full px-6 py-3 font-medium transition-colors motion-reduce:transition-none"
             >
               <MessageCircle className="size-5" aria-hidden="true" />
-              Join our community
+              Join the community
               <ArrowUpRight className="size-4" aria-hidden="true" />
             </a>
-
           </Reveal>
 
           <Reveal direction="left">
             <div className="bg-saffron mx-auto hidden w-full max-w-64 rounded-3xl p-5 sm:block">
-              <div className="overflow-hidden rounded-2xl bg-white">
-                <Image
+              <div className="overflow-hidden rounded-2xl">
+                <BrandIllustration
                   src={socialConfig.community.qrCode}
                   alt="Scan this QR code to join the Twizrr WhatsApp community."
                   width={586}
                   height={586}
                   sizes="216px"
-                  className="h-auto w-full"
+                  unoptimized
+                  className="bg-berry aspect-square"
+                  imageClassName="h-full w-full object-cover"
                 />
               </div>
 

@@ -3,7 +3,8 @@ import { BrandIllustration } from "@/components/ui/brand-illustration";
 export function CreatorVisual() {
   return (
     <BrandIllustration
-      src="/illustrations/creators.webp"
+      src="/illustrations/creators.webp?v=20261201"
+      unoptimized
       alt="Illustrated hands holding a smartphone, representing digital content creation."
       width={1800}
       height={1200}
