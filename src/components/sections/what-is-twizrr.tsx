@@ -8,19 +8,19 @@ import { introductionContent } from "@/content/waitlist";
 const concepts = [
   {
     title: "Connect.",
-    description: "Meet people who share your interests and join conversations.",
-  },
-  {
-    title: "Share.",
-    description: "Express yourself and share what matters to you.",
+    description: "Share what matters to you, meet people with similar interests and join conversations.",
   },
   {
     title: "Discover.",
-    description: "Explore interesting content, creators and new ideas.",
+    description: "Explore relevant content, interesting creators, products and new ideas.",
   },
   {
     title: "Earn.",
-    description: "Earn from your creativity through opportunities to work with brands and businesses.",
+    description: "Turn your creativity into income through opportunities to work with brands and businesses.",
+  },
+  {
+    title: "Grow.",
+    description: "Showcase your products, reach more customers and turn attention into sales.",
   },
 ];
 
