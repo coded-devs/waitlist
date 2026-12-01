@@ -45,7 +45,7 @@ export const audienceContent = {
   creators: {
     title: "Create, grow and earn.",
     description:
-    "Share your content, grow your audience and build your personal brand. Earn through paid brand partnerships and commissions from sales you help generate.",
+    "Share your content, grow your audience and build your personal brand. Earn from your creativity through opportunities to work with brands and businesses.",
   },
 
   businesses: {

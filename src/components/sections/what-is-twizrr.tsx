@@ -20,7 +20,7 @@ const concepts = [
   },
   {
     title: "Earn.",
-    description: "Turn your creativity into income through brand partnerships and commissions.",
+    description: "Earn from your creativity through opportunities to work with brands and businesses.",
   },
 ];
 

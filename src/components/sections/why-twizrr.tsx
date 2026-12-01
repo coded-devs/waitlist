@@ -11,7 +11,8 @@ const principles = [
   {
     number: "02",
     title: "More ways to earn",
-    description: "Turn your creativity into opportunities through brand partnerships and commissions.",
+    description:
+      "Grow your presence and explore opportunities to earn through collaborations with brands and businesses.",
   },
   {
     number: "03",
