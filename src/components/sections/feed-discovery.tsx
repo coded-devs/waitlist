@@ -27,7 +27,7 @@ export function FeedDiscovery() {
             role="img"
             aria-label="Banner image placeholder for banner2.webp"
             data-image-src="/illustrations/banner2.webp"
-            className="bg-bianca/10 mx-auto aspect-[1200/398] w-full max-w-4xl rounded-2xl"
+            className="bg-berry mx-auto aspect-[1200/398] w-full max-w-4xl rounded-2xl"
           />
         </Reveal>
       </Container>
