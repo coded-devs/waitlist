@@ -38,8 +38,8 @@ export function Footer() {
             <BrandLogo theme="dark" />
 
             <p className="text-bianca/75 mt-6 max-w-sm leading-relaxed">
-              A new social experience for people, creators and businesses to connect, share and
-              discover.
+              A social platform bringing people, creators and businesses together to connect,
+              share, discover and grow.
             </p>
 
             <div className="mt-8">

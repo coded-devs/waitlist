@@ -37,13 +37,13 @@ export function WhyTwizrr() {
                 id="why-heading"
                 className="font-display text-[clamp(2.25rem,5vw,4.5rem)] leading-[1.1] font-bold tracking-tight"
               >
-                Social starts with people.
+                More than a place to share content.
               </h2>
             </div>
 
             <p className="max-w-xl text-lg leading-relaxed sm:text-xl">
-              We believe social experiences should bring people closer to the things they care
-              about. Twizrr is being built around connections, creativity and discovery.
+              We&apos;re building Twizrr to bring people, creators and businesses closer together,
+              where content leads to connections, discovery, opportunities and growth.
             </p>
           </div>
         </Reveal>
