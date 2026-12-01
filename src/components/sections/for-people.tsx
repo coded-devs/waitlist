@@ -22,7 +22,7 @@ export function ForPeople() {
             />
 
             <div className="mt-8 flex flex-wrap gap-3">
-              {["Shared interests", "Connections", "Conversations"].map((item) => (
+              {["Discover content", "Conversations", "Shop securely"].map((item) => (
                 <span
                   key={item}
                   className="border-mocha/20 text-espresso rounded-full border px-4 py-2 text-sm"

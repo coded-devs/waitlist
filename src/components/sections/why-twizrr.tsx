@@ -5,18 +5,18 @@ import { Stagger, StaggerItem } from "@/components/motion/stagger";
 const principles = [
   {
     number: "01",
-    title: "Connection",
-    description: "Bring people closer through shared interests and meaningful conversations.",
+    title: "Better discovery",
+    description: "Find relevant content, interesting creators and conversations worth your attention.",
   },
   {
     number: "02",
-    title: "Creativity",
-    description: "Create space for expression, ideas and original content.",
+    title: "More ways to earn",
+    description: "Turn your creativity into opportunities through brand partnerships and commissions.",
   },
   {
     number: "03",
-    title: "Discovery",
-    description: "Make room for new perspectives, interests and communities.",
+    title: "Discover and shop",
+    description: "Explore products, connect with businesses and shop securely without leaving Twizrr.",
   },
 ];
 
@@ -42,8 +42,8 @@ export function WhyTwizrr() {
             </div>
 
             <p className="max-w-xl text-lg leading-relaxed sm:text-xl">
-              We&apos;re building Twizrr to bring people, creators and businesses closer together,
-              where content leads to connections, discovery, opportunities and growth.
+              On Twizrr, you can discover content that interests you, grow your audience, connect
+              with customers and find new opportunities through the things you share.
             </p>
           </div>
         </Reveal>

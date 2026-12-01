@@ -59,7 +59,7 @@ export const closingContent = {
   title: "Be part of what comes next.",
 
   description:
-    "Join the Twizrr waitlist and be among the first to experience what we're building.",
+    "Join the waitlist and be among the first to experience Twizrr.",
 } as const;
 
 export const faqs = [
@@ -80,7 +80,7 @@ export const faqs = [
   {
     question: "How can creators earn on Twizrr?",
     answer:
-      "Creators can earn through paid brand partnerships and commissions from sales they help generate, giving creators of different sizes opportunities to earn.",
+      "Creators can earn through paid brand collaborations or commissions when their product recommendations generate sales. This also gives smaller creators opportunities to earn based on results.",
   },
   {
     question: "What can businesses do on Twizrr?",

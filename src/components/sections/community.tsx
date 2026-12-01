@@ -21,7 +21,7 @@ export function Community() {
               id="community-heading"
               eyebrow="The Twizrr community"
               title="Be part of our journey."
-              description="Stay updated, connect with others and follow our journey as we build Twizrr."
+              description="Stay updated, meet other members and join the conversation in the Twizrr community."
             />
 
             <a
