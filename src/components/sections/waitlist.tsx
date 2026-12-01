@@ -13,7 +13,7 @@ export function Waitlist() {
       <Container>
         <SectionHeading
           id="waitlist-heading"
-          eyebrow="Early access"
+          eyebrow="Join the community"
           title="Join the Twizrr waitlist."
           description="Tell us a little about yourself and what you would like to experience on Twizrr."
           align="center"
@@ -24,8 +24,7 @@ export function Waitlist() {
         </div>
 
         <p className="text-muted mx-auto mt-6 max-w-lg text-center text-sm leading-relaxed">
-          Joining the waitlist does not guarantee beta access. Selected participants will receive
-          further information by email.
+          We&apos;ll notify you by email when the beta is ready.
         </p>
       </Container>
     </section>
