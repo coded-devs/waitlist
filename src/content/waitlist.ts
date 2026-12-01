@@ -21,6 +21,8 @@ export const heroContent = {
   description:
     "A new social platform bringing people, creators and businesses together to connect, share, discover and grow.",
 
+  accessNote: "Open to everyone.",
+
   scrollLabel: "Discover more",
 } as const;
 
