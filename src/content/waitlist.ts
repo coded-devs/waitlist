@@ -29,7 +29,7 @@ export const heroContent = {
 export const introductionContent = {
   eyebrow: "Meet Twizrr",
 
-  title: "A new way to connect, share and discover.",
+  title: "A new way to connect, share, discover and earn.",
 
   description:
     "Twizrr is a social platform for people, creators and businesses to connect, share content, discover interesting things and access new opportunities.",
