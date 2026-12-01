@@ -25,6 +25,7 @@
 }
 
 #why-twizrr .why-twizrr-intro,
+#why-twizrr .why-twizrr-intro-column,
 #why-twizrr .why-twizrr-benefits {
   min-width: 0;
 }
@@ -71,6 +72,14 @@
   color: var(--color-bianca);
 }
 
+#why-twizrr .why-twizrr-benefit-heading h3 {
+  color: var(--color-saffron);
+}
+
+#why-twizrr .why-twizrr-benefit-heading svg {
+  color: var(--color-saffron);
+}
+
 #why-twizrr .why-twizrr-benefit-description {
   padding: 1.5rem 1.25rem 1.25rem;
   color: rgb(28 18 8 / 85%);
@@ -86,6 +95,16 @@
 
   #why-twizrr .why-twizrr-benefit {
     top: 7rem;
+  }
+
+  #why-twizrr .why-twizrr-intro {
+    position: sticky;
+    top: 7rem;
+    align-self: start;
+  }
+
+  #why-twizrr .why-twizrr-intro-column {
+    align-self: stretch;
   }
 
   #why-twizrr .why-twizrr-benefit:nth-child(2) {

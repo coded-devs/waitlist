@@ -33,8 +33,8 @@ export function WhyTwizrr() {
     >
       <Container>
         <div className="why-twizrr-layout">
-          <Reveal>
-            <div className="why-twizrr-intro">
+          <div className="why-twizrr-intro-column lg:self-stretch">
+            <Reveal className="why-twizrr-intro">
               <p className="mb-5 text-sm font-medium tracking-widest uppercase">Why Twizrr?</p>
 
               <h2
@@ -47,8 +47,8 @@ export function WhyTwizrr() {
                 On Twizrr, you can discover content that interests you, grow your audience, connect
                 with customers and find new opportunities through the things you share.
               </p>
-            </div>
-          </Reveal>
+            </Reveal>
+          </div>
 
           <div className="why-twizrr-benefits">
             {principles.map((principle) => (
