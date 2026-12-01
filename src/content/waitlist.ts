@@ -22,7 +22,6 @@ export const heroContent = {
     "A new social experience bringing people, creators and businesses together to connect, create, earn, discover and grow.",
 
   accessNote: "Open to everyone.",
-
 } as const;
 
 export const introductionContent = {
@@ -38,34 +37,33 @@ export const audienceContent = {
   people: {
     title: "Find your friends.",
     description:
-    "Connect with others, share what matters to you, discover interesting content and products, and join conversations. Shop safely and securely without leaving Twizrr.",
+      "Connect with others, share what matters to you, discover interesting content and products, and join conversations. Shop safely and securely without leaving Twizrr.",
   },
 
   creators: {
     title: "Create, grow and earn.",
     description:
-    "Share your content, grow your audience and build your personal brand. Earn from your creativity through opportunities to work with brands and businesses.",
+      "Share your content, grow your audience and build your personal brand. Earn from your creativity through opportunities to work with brands and businesses.",
   },
 
   businesses: {
     title: "Reach more people. Grow your business.",
     description:
-    "Showcase your products, connect with customers and partner with creators to reach more people. Sell directly on Twizrr and manage your products and orders in one place.",
+      "Showcase your products, connect with customers and partner with creators to reach more people. Sell directly on Twizrr and manage your products and orders in one place.",
   },
 } as const;
 
 export const closingContent = {
   title: "Be part of what comes next.",
 
-  description:
-    "Join the waitlist and be among the first to experience Twizrr.",
+  description: "Join the waitlist and be among the first to experience Twizrr.",
 } as const;
 
 export const faqs = [
   {
     question: "What is Twizrr?",
     answer:
-      "Twizrr is a social platform for people, creators and businesses to connect, share content, discover interesting things and access new opportunities.",
+      "Twizrr is a social media platform where people connect, share content and shop safely, creators grow their audience and earn, and businesses reach customers, sell products and manage orders directly on Twizrr.",
   },
   {
     question: "Who can join the waitlist?",
@@ -79,7 +77,7 @@ export const faqs = [
   {
     question: "How can creators earn on Twizrr?",
     answer:
-      "Creators can earn through paid brand collaborations or commissions when their product recommendations generate sales. This also gives smaller creators opportunities to earn based on results.",
+      "Creators can earn through paid collaborations with brands and businesses, commissions from product sales, and Creator Rewards directly from Twizrr. These opportunities are designed to help you earn from your content and creativity, regardless of audience size.",
   },
   {
     question: "What can businesses do on Twizrr?",
@@ -93,7 +91,7 @@ export const faqs = [
   },
   {
     question: "When will I get access to Twizrr?",
-    answer: "We'll notify you by email when the beta is ready.",
+    answer: "We'll notify you by email and in the whatsapp community when the beta is ready.",
   },
 ] as const;
 export const discoveryContent = {
