@@ -19,6 +19,84 @@
   --font-sans: var(--font-cabinet-grotesk), sans-serif;
 }
 
+#why-twizrr .why-twizrr-layout {
+  display: grid;
+  gap: 3rem;
+}
+
+#why-twizrr .why-twizrr-intro,
+#why-twizrr .why-twizrr-benefits {
+  min-width: 0;
+}
+
+#why-twizrr .why-twizrr-benefits {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  isolation: isolate;
+}
+
+#why-twizrr .why-twizrr-benefit {
+  position: sticky;
+  top: 6rem;
+  z-index: 1;
+  min-width: 0;
+  padding: 0.75rem;
+  border: 1px solid rgb(28 18 8 / 12%);
+  border-radius: 1.5rem;
+  background: var(--color-bianca);
+  box-shadow: 0 1rem 2.5rem rgb(28 18 8 / 12%);
+  scroll-margin-top: 6rem;
+}
+
+#why-twizrr .why-twizrr-benefit:nth-child(2) {
+  top: 6.75rem;
+  z-index: 2;
+}
+
+#why-twizrr .why-twizrr-benefit:nth-child(3) {
+  top: 7.5rem;
+  z-index: 3;
+}
+
+#why-twizrr .why-twizrr-benefit-heading {
+  display: flex;
+  min-height: 7.5rem;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  background: var(--color-espresso);
+  color: var(--color-bianca);
+}
+
+#why-twizrr .why-twizrr-benefit-description {
+  padding: 1.5rem 1.25rem 1.25rem;
+  color: rgb(28 18 8 / 85%);
+  line-height: 1.7;
+}
+
+@media (min-width: 1024px) {
+  #why-twizrr .why-twizrr-layout {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    align-items: start;
+    gap: clamp(3rem, 6vw, 6rem);
+  }
+
+  #why-twizrr .why-twizrr-benefit {
+    top: 7rem;
+  }
+
+  #why-twizrr .why-twizrr-benefit:nth-child(2) {
+    top: 7.75rem;
+  }
+
+  #why-twizrr .why-twizrr-benefit:nth-child(3) {
+    top: 8.5rem;
+  }
+}
+
 html {
   scroll-behavior: smooth;
 }

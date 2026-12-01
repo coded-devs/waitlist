@@ -1,9 +1,7 @@
 import { Compass, Handshake, ShoppingBag } from "lucide-react";
 
-import styles from "./why-twizrr.module.css";
 import { Container } from "@/components/ui/container";
 import { Reveal } from "@/components/motion/reveal";
-import { Stagger, StaggerItem } from "@/components/motion/stagger";
 
 const principles = [
   {
@@ -31,12 +29,12 @@ export function WhyTwizrr() {
     <section
       id="why-twizrr"
       aria-labelledby="why-heading"
-      className="bg-saffron text-espresso relative isolate scroll-mt-24 overflow-visible py-20 sm:py-28 md:overflow-hidden"
+      className="bg-saffron text-espresso relative isolate scroll-mt-24 overflow-visible py-20 sm:py-28"
     >
       <Container>
-        <Reveal>
-          <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-16">
-            <div>
+        <div className="why-twizrr-layout">
+          <Reveal>
+            <div className="why-twizrr-intro">
               <p className="mb-5 text-sm font-medium tracking-widest uppercase">Why Twizrr?</p>
 
               <h2
@@ -45,31 +43,28 @@ export function WhyTwizrr() {
               >
                 More than a place to share content.
               </h2>
+              <p className="mt-6 max-w-xl text-lg leading-relaxed sm:text-xl">
+                On Twizrr, you can discover content that interests you, grow your audience, connect
+                with customers and find new opportunities through the things you share.
+              </p>
             </div>
+          </Reveal>
 
-            <p className="max-w-xl text-lg leading-relaxed sm:text-xl">
-              On Twizrr, you can discover content that interests you, grow your audience, connect
-              with customers and find new opportunities through the things you share.
-            </p>
+          <div className="why-twizrr-benefits">
+            {principles.map((principle) => (
+              <article key={principle.title} className="why-twizrr-benefit">
+                <div className="why-twizrr-benefit-heading">
+                  <principle.icon className="size-6 shrink-0" aria-hidden="true" />
+                  <h3 className="font-display text-2xl font-bold text-balance">
+                    {principle.title}
+                  </h3>
+                </div>
+
+                <p className="why-twizrr-benefit-description">{principle.description}</p>
+              </article>
+            ))}
           </div>
-        </Reveal>
-
-        <Stagger className={`mt-14 grid gap-8 md:grid-cols-3 ${styles.benefits}`}>
-          {principles.map((principle) => (
-            <StaggerItem
-              key={principle.title}
-              className={`border-espresso/30 border-t pt-6 ${styles.benefit}`}
-            >
-              <principle.icon className="size-6" aria-hidden="true" />
-
-              <h3 className="font-display mt-4 text-2xl font-bold text-balance">
-                {principle.title}
-              </h3>
-
-              <p className="text-espresso/85 mt-3 leading-relaxed">{principle.description}</p>
-            </StaggerItem>
-          ))}
-        </Stagger>
+        </div>
       </Container>
     </section>
   );
