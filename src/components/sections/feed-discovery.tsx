@@ -1,7 +1,6 @@
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Reveal } from "@/components/motion/reveal";
-import { Stagger, StaggerItem } from "@/components/motion/stagger";
 import { discoveryContent } from "@/content/waitlist";
 
 export function FeedDiscovery() {
@@ -23,17 +22,14 @@ export function FeedDiscovery() {
           />
         </Reveal>
 
-        {/* Original discovery illustration pending extraction. */}
-
-        <Stagger className="mx-auto mt-12 grid max-w-5xl gap-8 md:grid-cols-3">
-          {discoveryContent.highlights.map((highlight) => (
-            <StaggerItem key={highlight.title} className="border-bianca/20 border-t pt-6">
-              <h3 className="font-display text-saffron text-xl font-bold">{highlight.title}</h3>
-
-              <p className="text-bianca/75 mt-3 leading-relaxed">{highlight.description}</p>
-            </StaggerItem>
-          ))}
-        </Stagger>
+        <Reveal className="mt-10 sm:mt-14">
+          <div
+            role="img"
+            aria-label="Banner image placeholder for banner2.webp"
+            data-image-src="/illustrations/banner2.webp"
+            className="bg-berry mx-auto aspect-[1200/398] w-full max-w-4xl rounded-2xl"
+          />
+        </Reveal>
       </Container>
     </section>
   );
