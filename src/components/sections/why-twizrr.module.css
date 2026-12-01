@@ -3,15 +3,20 @@
   isolation: isolate;
 }
 
-@media (max-width: 767px) and (min-height: 641px) and (prefers-reduced-motion: no-preference) {
+@media (max-width: 767px) {
   .benefit {
-    position: sticky;
     min-width: 0;
     padding: 1.5rem;
     border-top: 1px solid rgb(28 18 8 / 30%);
     border-radius: 1rem;
     background: var(--color-bianca);
     scroll-margin-top: 6rem;
+  }
+}
+
+@media (max-width: 767px) and (min-height: 481px) and (prefers-reduced-motion: no-preference) {
+  .benefit {
+    position: sticky;
   }
 
   .benefit:nth-child(1) {
