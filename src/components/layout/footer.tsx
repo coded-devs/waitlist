@@ -1,4 +1,5 @@
 import { ArrowUpRight } from "lucide-react";
+import Image from "next/image";
 
 import { Container } from "@/components/ui/container";
 import { BrandLogo } from "@/components/ui/brand-logo";
@@ -96,10 +97,25 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="border-bianca/15 mt-12 border-t pt-6">
-          <p className="text-bianca/60 text-sm">
-            © {new Date().getFullYear()} Twizrr. All rights reserved.
-          </p>
+        <div className="border-bianca/15 mt-12 flex flex-col gap-4 border-t pt-6 text-sm sm:flex-row sm:items-center sm:justify-between">
+          <p className="text-bianca/60">© 2026 CodedDevs Technology LTD. All rights reserved.</p>
+
+          <a
+            href="https://codeddevs.org"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-bianca/60 hover:text-bianca inline-flex w-fit items-center gap-2 transition-colors motion-reduce:transition-none"
+          >
+            <span>A product of</span>
+            <Image
+              src="/attribution/codeddevs-icon.png"
+              alt=""
+              width={24}
+              height={24}
+              className="size-5 rounded object-cover"
+            />
+            <span>CodedDevs Technology LTD</span>
+          </a>
         </div>
       </Container>
     </footer>
