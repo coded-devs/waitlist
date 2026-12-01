@@ -50,7 +50,7 @@ const concepts = [
   {
     title: "Grow.",
     description: "Showcase your products, reach more customers and turn attention into sales.",
-    cardClassName: "border border-espresso/10 bg-bianca text-espresso",
+    cardClassName: "bg-bianca text-espresso",
     titleClassName: "text-espresso",
     descriptionClassName: "text-mocha",
     markerClassName: "bg-berry",
