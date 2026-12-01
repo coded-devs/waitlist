@@ -1,10 +1,15 @@
+import { BrandIllustration } from "@/components/ui/brand-illustration";
+
 export function IntroductionVisual() {
   return (
-    <div
-      role="img"
-      aria-label="Banner image placeholder for banner.webp"
-      data-image-src="/illustrations/banner.webp"
-      className="bg-berry mx-auto aspect-[1200/398] w-full max-w-4xl rounded-2xl"
+    <BrandIllustration
+      src="/illustrations/banner.webp?v=20261201"
+      alt="Twizrr introduction banner."
+      width={2400}
+      height={800}
+      unoptimized
+      className="bg-berry aspect-[3/1] max-w-4xl rounded-2xl"
+      imageClassName="h-full object-cover"
     />
   );
 }

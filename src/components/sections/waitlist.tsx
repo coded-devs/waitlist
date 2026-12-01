@@ -8,15 +8,15 @@ export function Waitlist() {
     <section
       id={siteConfig.waitlist.sectionId}
       aria-labelledby="waitlist-heading"
-      className="bg-bianca scroll-mt-24 py-20 sm:py-28"
+      className="bg-bianca scroll-mt-[6.5rem] pt-0 pb-20 sm:pt-0 sm:pb-28"
     >
       <Container>
         <SectionHeading
           id="waitlist-heading"
-          eyebrow="Beta updates"
-          title="Join the Twizrr waitlist."
+          title="Join the waitlist."
           description="Tell us a little about yourself and what you would like to experience on Twizrr."
           align="center"
+          className="mt-5"
         />
 
         <div className="border-mocha/15 mx-auto mt-12 max-w-2xl rounded-3xl border bg-white p-4 sm:p-8">

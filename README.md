@@ -4,15 +4,6 @@ The official beta waitlist website for Twizrr, a social
 platform for people, creators and businesses to connect,
 share and discover content.
 
-## Project Scope
-
-- Public waitlist open to everyone.
-- Invitation-based beta access.
-- Creator-first and desktop-first product rollout.
-- Social experience as the initial beta focus.
-- Registration through an existing Tally form.
-- Responsive and accessible landing page.
-
 ## Technology Stack
 
 - Next.js
@@ -63,6 +54,24 @@ Official colours:
 - Bianca: #FBF7F2
 - Mocha: #6B5B4E
 
+## Landing Page Illustrations
+
+Add or replace image files in `public/illustrations/` using these exact names and canvas sizes. Keep the listed aspect ratio so each image fits its section.
+
+| Section                 | File name         | Design canvas  | Ratio |
+| ----------------------- | ----------------- | -------------- | ----- |
+| Hero                    | `hero.webp`       | 1200 × 960 px  | 5:4   |
+| Meet Twizrr banner      | `banner.webp`     | 2400 × 800 px  | 3:1   |
+| Feed & Discovery banner | `banner2.webp`    | 2400 × 800 px  | 3:1   |
+| For People              | `people.webp`     | 1800 × 1200 px | 3:2   |
+| For Creators            | `creators.webp`   | 1800 × 1200 px | 3:2   |
+| For Business            | `businesses.webp` | 1800 × 1200 px | 3:2   |
+| WhatsApp community QR   | `whatsapp-qr.png` | 1200 × 1200 px | 1:1   |
+
+All listed images show a berry placeholder while their files are missing. Add or replace the image in `public/illustrations/` with the matching name to display it; no component changes are needed.
+
+For the QR image, use a 1200 × 1200 px Canva canvas. Keep the QR code black on white with a clear margin on all sides so it remains easy to scan. The website scales it down to fit the QR slot.
+
 ## Architecture
 
 The application follows a static-first, component-based
@@ -70,15 +79,3 @@ architecture using the Next.js App Router.
 
 Registration is handled by Tally. The application does
 not require a separate registration API or database.
-
-## Repository
-
-https://github.com/coded-devs/waitlist
-
-## Target Domain
-
-https://waitlist.twizrr.com
-
-## Project Status
-
-Under active development.

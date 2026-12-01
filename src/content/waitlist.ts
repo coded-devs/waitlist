@@ -19,7 +19,7 @@ export const heroContent = {
   highlightedText: "Twizrr.",
 
   description:
-    "A new social experience bringing people, creators and businesses together to connect, share, discover and grow.",
+    "A new social experience bringing people, creators and businesses together to connect, create, earn, discover and grow.",
 
   accessNote: "Open to everyone.",
 
@@ -28,7 +28,7 @@ export const heroContent = {
 export const introductionContent = {
   eyebrow: "Meet Twizrr",
 
-  title: "A new way to connect, share, discover and earn.",
+  title: "A new way to discover, share and earn.",
 
   description:
     "Twizrr brings people, creators and businesses together to share content, discover interesting things, build connections and access new opportunities.",
@@ -36,7 +36,7 @@ export const introductionContent = {
 
 export const audienceContent = {
   people: {
-    title: "Find your people.",
+    title: "Find your friends.",
     description:
     "Connect with others, share what matters to you, discover interesting content and products, and join conversations. Shop safely and securely without leaving Twizrr.",
   },
