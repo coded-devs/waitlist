@@ -11,10 +11,10 @@ export function Hero() {
   return (
     <section
       aria-labelledby="hero-heading"
-      className="bg-espresso text-bianca relative isolate overflow-hidden pt-12 pb-8 sm:pt-16 lg:pt-20"
+      className="bg-espresso text-bianca relative isolate overflow-hidden pt-12 pb-8 sm:pt-16 lg:pt-16"
     >
       <Container>
-        <Stagger className="mx-auto flex max-w-6xl flex-col items-center gap-6 text-center">
+        <Stagger className="mx-auto flex max-w-6xl flex-col items-center gap-6 text-center lg:gap-5">
           <StaggerItem>
             <h1
               id="hero-heading"
@@ -40,7 +40,7 @@ export function Hero() {
           </StaggerItem>
         </Stagger>
 
-        <Reveal className="mt-6 sm:mt-8" distance={16}>
+        <Reveal className="mt-6 sm:mt-8 lg:mt-6" distance={16}>
           <HeroVisual />
         </Reveal>
 
